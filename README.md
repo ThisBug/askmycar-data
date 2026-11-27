@@ -1,9 +1,11 @@
 # askmycar open data
 
-Three tables behind three reference sites, published so every number those sites print can be
+Five tables behind three reference sites, published so every number those sites print can be
 re-checked without scraping a page. Nothing is recalculated on export: the CSVs are written
 straight from the same source files that build the pages, so a mismatch between CSV and page is
-a bug in one of them.
+a bug in one of them. The exporters live in `ops/dist/`: `export_csv.py` builds the EV tables,
+`export_legal_csv.py` the state vehicle rules, and `export_obd_csv.py` the OBD code and symptom
+tables.
 
 The sites these tables support:
 
