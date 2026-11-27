@@ -87,3 +87,54 @@ change.
 The EIA and fueleconomy.gov figures are US government data, public domain. The state vehicle
 rules are transcribed from statutes and official DMV pages cited in each row — the transcription
 and the column choices are released under CC0.
+
+## us-obd-codes-2026-11.csv
+
+One row per released OBD-II code, 52 rows, behind https://askmycar.com/obd/ . The source
+folder holds 266 code JSONs; only the 52 whose built page exists under `dist/obd/` (page
+slug = the code lowercased) are exported — the other 214 have no published page and are
+not carried here.
+
+| Column | Unit | Meaning |
+|---|---|---|
+| `code` | — | OBD-II code as printed on the page, e.g. `P0420` |
+| `code_family` | — | Code series: first letter of the code, `P` / `B` / `C` / `U` |
+| `name` | — | Code name as the page prints it |
+| `data_slug` | — | Long slug in the source JSON; not the URL segment |
+| `page_slug` | — | URL segment, the code lowercased, e.g. `p0420` |
+| `severity_level` | — | Severity tier from the code JSON: `safe` / `caution` / `stop` |
+| `severity_note` | — | Severity note text from the same block |
+| `can_drive` | — | Usability verdict: `yes` / `conditional` / `no` |
+| `drive_window_value` | number | Planned driving window number; empty when no window is stated |
+| `drive_window_unit` | — | Window unit: `days` / `week` / `weeks` / `month` / `months`; empty when no window |
+| `drive_window_confidence` | — | `estimate`, or empty when no window is stated |
+| `conditions` | list | Keep-driving conditions; several items joined by ` \| ` |
+| `hard_stops` | list | Stop-and-park conditions; several items joined by ` \| ` |
+| `source_url` | URL | Full absolute URL of the code page, no `.html`, no `www` |
+
+The per-code risks table (timeframe, risk, repair band) is not carried in this CSV.
+Multi-value cells use ` | ` (space, pipe, space) as the separator; an empty cell means the
+source had no item, not a missing export. Every row's `source_url` points to its own page:
+`https://askmycar.com/obd/{page_slug}/`. The CSV and the page come from the same source
+file, so a mismatch between them is a bug in one of them.
+
+## us-obd-symptoms-2026-11.csv
+
+One row per symptom page, 36 rows, behind https://askmycar.com/symptoms/ . All 36 symptom
+JSONs have a built page, so every source row is exported.
+
+| Column | Unit | Meaning |
+|---|---|---|
+| `slug` | — | Symptom page URL segment, e.g. `ac-blows-warm-air` |
+| `title` | — | Symptom title as the page prints it |
+| `one_liner` | — | One-line summary shown under the title |
+| `can_drive_verdict` | — | Drive verdict: `safe` / `caution` / `stop` |
+| `likely_codes` | list | Codes the symptom commonly sets; several joined by ` \| `; empty means no code is recorded for it |
+| `stop_if` | list | Stop-and-get-it-looked-at conditions; several joined by ` \| ` |
+| `source_url` | URL | Full absolute URL of the symptom page, no `.html`, no `www` |
+
+There is no check-count column: the symptom page renders an ordered list of first checks
+but prints no standalone count, so none is exported rather than derived. Multi-value cells
+use ` | ` (space, pipe, space). Every row's `source_url` points to its own page:
+`https://askmycar.com/symptoms/{slug}/`. The CSV and the page come from the same source
+file, so a mismatch between them is a bug in one of them.
