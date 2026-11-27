@@ -1,0 +1,84 @@
+slug,brand,name,model_year,drivetrain,body_class,epa_range_mi,mpge,kwh_per_100mi,charge_240v_hours,epa_annual_fuel_cost_usd,epa_vehicle_id,source_url
+tesla-model-3,Tesla,Model 3 Premium RWD,2026,RWD,Midsize Cars,363,137,24.64,11.7,550,50038,https://www.fueleconomy.gov/ws/rest/vehicle/50038
+tesla-model-y,Tesla,Model Y Long Range RWD,2026,RWD,Small Sport Utility Vehicle 2WD,357,134,25.23,10,550,49743,https://www.fueleconomy.gov/ws/rest/vehicle/49743
+tesla-model-s,Tesla,Model S,2026,AWD,Large Cars,410,124,27.13,9.7,600,49741,https://www.fueleconomy.gov/ws/rest/vehicle/49741
+tesla-model-x,Tesla,Model X,2026,AWD,Standard Sport Utility Vehicle 4WD,352,105,32.2,14,700,49745,https://www.fueleconomy.gov/ws/rest/vehicle/49745
+tesla-cybertruck,Tesla,Cybertruck Long Range,2026,RWD,Standard Pickup Trucks 2WD,335,78,43.36,12,1000,50249,https://www.fueleconomy.gov/ws/rest/vehicle/50249
+rivian-r1t,Rivian,"R1T Dual Max (22"")",2026,4WD,Standard Pickup Trucks 4WD,420,87,38.84,15,850,49694,https://www.fueleconomy.gov/ws/rest/vehicle/49694
+rivian-r1s,Rivian,"R1S Dual Max (22"")",2026,4WD,Standard Sport Utility Vehicle 4WD,410,84,39.94,15,900,49719,https://www.fueleconomy.gov/ws/rest/vehicle/49719
+lucid-air,Lucid,"Air Grand Touring AWD (19"")",2026,AWD,Large Cars,512,128,26.43,13,600,49966,https://www.fueleconomy.gov/ws/rest/vehicle/49966
+ford-mustang-mach-e,Ford,Mustang Mach-E RWD Extended,2026,RWD,Small Sport Utility Vehicle 2WD,320,110,30.67,9.6,700,50205,https://www.fueleconomy.gov/ws/rest/vehicle/50205
+chevrolet-blazer-ev,Chevrolet,Blazer EV FWD,2026,FWD,Small Sport Utility Vehicle 2WD,312,104,32.29,9.5,750,49644,https://www.fueleconomy.gov/ws/rest/vehicle/49644
+chevrolet-equinox-ev,Chevrolet,Equinox EV FWD,2026,FWD,Small Sport Utility Vehicle 2WD,319,108,31.08,9.5,700,49953,https://www.fueleconomy.gov/ws/rest/vehicle/49953
+hyundai-ioniq-5,Hyundai,Ioniq 5 RWD,2026,RWD,Small Sport Utility Vehicle 2WD,318,114,30,9.1,700,49960,https://www.fueleconomy.gov/ws/rest/vehicle/49960
+hyundai-ioniq-9,Hyundai,Ioniq 9 RWD,2026,RWD,Standard Sport Utility Vehicle 2WD,335,92,37,11.7,850,49661,https://www.fueleconomy.gov/ws/rest/vehicle/49661
+kia-ev6,Kia,EV6 Long Range RWD,2026,RWD,Small Sport Utility Vehicle 2WD,319,114,29.58,9,650,50214,https://www.fueleconomy.gov/ws/rest/vehicle/50214
+kia-ev9,Kia,EV9 Long Range RWD,2026,RWD,Standard Sport Utility Vehicle 2WD,305,89,38,10.7,850,49666,https://www.fueleconomy.gov/ws/rest/vehicle/49666
+kia-niro-ev,Kia,Niro Electric,2026,FWD,Small Sport Utility Vehicle 2WD,253,113,30,7.5,700,49664,https://www.fueleconomy.gov/ws/rest/vehicle/49664
+bmw-i4,BMW,"i4 eDrive40 Gran Coupe (18"")",2026,RWD,Compact Cars,333,118,28.53,9,650,50188,https://www.fueleconomy.gov/ws/rest/vehicle/50188
+bmw-ix,BMW,"iX xDrive60 (20"")",2026,AWD,Standard Sport Utility Vehicle 4WD,364,97,34.71,11,800,49623,https://www.fueleconomy.gov/ws/rest/vehicle/49623
+bmw-i5,BMW,"i5 eDrive40 Sedan (19"")",2026,RWD,Compact Cars,310,110,30.61,8,700,49613,https://www.fueleconomy.gov/ws/rest/vehicle/49613
+mercedes-eqe,Mercedes-Benz,EQE 320 Plus,2026,RWD,Midsize Cars,308,94,35.63,11.5,800,49679,https://www.fueleconomy.gov/ws/rest/vehicle/49679
+mercedes-eqs,Mercedes-Benz,EQS 450 Plus,2026,RWD,Large Cars,390,98,34.01,14,750,49681,https://www.fueleconomy.gov/ws/rest/vehicle/49681
+volkswagen-id4,Volkswagen,ID.4,2026,RWD,Small Sport Utility Vehicle 2WD,291,113,29.78,8,650,49987,https://www.fueleconomy.gov/ws/rest/vehicle/49987
+nissan-ariya,Nissan,Ariya FWD 87 kWh,2026,FWD,Small Sport Utility Vehicle 2WD,289,98,34.37,14,750,50227,https://www.fueleconomy.gov/ws/rest/vehicle/50227
+nissan-leaf,Nissan,"Leaf 75 kWh (18"" steel wheels)",2026,FWD,Small Station Wagons,303,121,27.82,12,650,49975,https://www.fueleconomy.gov/ws/rest/vehicle/49975
+polestar-3,Polestar,"3 Long Range Dual Motor (21"")",2026,AWD,Standard Sport Utility Vehicle 4WD,312,90,37.53,11,850,50229,https://www.fueleconomy.gov/ws/rest/vehicle/50229
+volvo-ex30,Volvo,EX30 Single Motor Extended Range,2026,RWD,Small Sport Utility Vehicle 2WD,261,116,29.17,8,650,49989,https://www.fueleconomy.gov/ws/rest/vehicle/49989
+volvo-ex90,Volvo,"EX90 Twin Motor (21"")",2026,AWD,Standard Sport Utility Vehicle 4WD,305,88,38.32,11,850,50257,https://www.fueleconomy.gov/ws/rest/vehicle/50257
+subaru-solterra,Subaru,Solterra AWD,2026,AWD,Small Sport Utility Vehicle 4WD,288,120,27.96,8,650,49982,https://www.fueleconomy.gov/ws/rest/vehicle/49982
+toyota-bz,Toyota,bZ (191 Ah pack),2026,FWD,Small Sport Utility Vehicle 2WD,314,131,25.5,8,550,50042,https://www.fueleconomy.gov/ws/rest/vehicle/50042
+honda-prologue,Honda,Prologue FWD,2026,FWD,Standard Sport Utility Vehicle 2WD,308,104,32.55,9.5,750,50208,https://www.fueleconomy.gov/ws/rest/vehicle/50208
+genesis-gv60,Genesis,GV60 RWD,2026,RWD,Small Sport Utility Vehicle 2WD,306,110,30.57,8.1,700,49652,https://www.fueleconomy.gov/ws/rest/vehicle/49652
+genesis-electrified-gv70,Genesis,"Electrified GV70 AWD (19"")",2026,AWD,Standard Sport Utility Vehicle 4WD,263,96,35,8.9,800,49656,https://www.fueleconomy.gov/ws/rest/vehicle/49656
+audi-q4-etron,Audi,Q4 45 e-tron,2026,RWD,Standard Sport Utility Vehicle 2WD,288,115,29.4,12,650,49612,https://www.fueleconomy.gov/ws/rest/vehicle/49612
+acura-zdx,Acura,ZDX RWD,2026,RWD,Standard Sport Utility Vehicle 2WD,327,91,36.86,11.2,850,50023,https://www.fueleconomy.gov/ws/rest/vehicle/50023
+audi-rs-etron,Audi,RS e-tron GT Performance,2026,AWD,Compact Cars,278,84,40.18,15.5,900,50184,https://www.fueleconomy.gov/ws/rest/vehicle/50184
+audi-s-etron,Audi,S e-tron GT (20 inch wheels),2026,AWD,Compact Cars,300,90,37.65,15.5,850,50185,https://www.fueleconomy.gov/ws/rest/vehicle/50185
+bmw-i7,BMW,i7 eDrive50 Sedan (19 inch Wheels),2026,RWD,Large Cars,314,88,38.2,10.0,850,49940,https://www.fueleconomy.gov/ws/rest/vehicle/49940
+bugatti-rimac-nevera,Bugatti Rimac,Nevera R,2026,4WD,Two Seaters,174,51,66.45,17.6,1500,49630,https://www.fueleconomy.gov/ws/rest/vehicle/49630
+cadillac-celestiq,Cadillac,CELESTIQ,2026,AWD,Midsizel Station Wagons,303,81,41.7,8.0,950,50197,https://www.fueleconomy.gov/ws/rest/vehicle/50197
+cadillac-lyriq,Cadillac,LYRIQ (11 kW Charger),2026,RWD,Small Sport Utility Vehicle 2WD,326,92,36.82,11.2,850,49631,https://www.fueleconomy.gov/ws/rest/vehicle/49631
+cadillac-optiq,Cadillac,OPTIQ RWD (11 kW Charger),2026,RWD,Standard Sport Utility Vehicle 2WD,317,105,32.08,9.5,700,49949,https://www.fueleconomy.gov/ws/rest/vehicle/49949
+cadillac-vistiq,Cadillac,VISTIQ (11 kW Charger),2026,AWD,Standard Sport Utility Vehicle 4WD,305,86,39.35,11.2,900,49636,https://www.fueleconomy.gov/ws/rest/vehicle/49636
+chevrolet-silverado,Chevrolet,Silverado EV Max Range WT (19kW Charger),2026,4WD,Standard Pickup Trucks 4WD,493,68,49.48,13.8,1100,49639,https://www.fueleconomy.gov/ws/rest/vehicle/49639
+dodge-charger,Dodge,Charger Daytona R/T AWD 255/45R20,2026,AWD,Large Cars,295,95,35.58,10.0,800,49958,https://www.fueleconomy.gov/ws/rest/vehicle/49958
+fiat-500e,Fiat,500e,2026,FWD,Minicompact Cars,149,116,29.18,6.2,650,50198,https://www.fueleconomy.gov/ws/rest/vehicle/50198
+gmc-sierra,GMC,SIERRA EV Ext Range (11kW Charger),2026,4WD,Standard Pickup Trucks 4WD,410,68,49.55,18.6,1100,49658,https://www.fueleconomy.gov/ws/rest/vehicle/49658
+genesis-g80,Genesis,Electrified G80,2026,AWD,Midsize Cars,300,96,35.0,10.3,800,49651,https://www.fueleconomy.gov/ws/rest/vehicle/49651
+jeep-recon,Jeep,Recon MOAB 4WD,2026,AWD,Small Sport Utility Vehicle 4WD,222,71,47.56,9.4,1050,50449,https://www.fueleconomy.gov/ws/rest/vehicle/50449
+jeep-wagoneer,Jeep,Wagoneer S AWD (Falken tire),2026,AWD,Standard Sport Utility Vehicle 4WD,294,93,36.2,10.0,800,50209,https://www.fueleconomy.gov/ws/rest/vehicle/50209
+lexus-es,Lexus,ES 350e (19 inch Wheels),2026,FWD,Midsize Cars,307,127,27.0,8.0,600,50450,https://www.fueleconomy.gov/ws/rest/vehicle/50450
+lexus-rz,Lexus,RZ 350e FWD (18 inch wheels),2026,FWD,Small Sport Utility Vehicle 2WD,301,126,26.6,8.0,600,50291,https://www.fueleconomy.gov/ws/rest/vehicle/50291
+lucid-gravity,Lucid,Gravity GT w/20F21R wheels (2R),2026,AWD,Standard Sport Utility Vehicle 4WD,450,108,31.09,9.5,700,49670,https://www.fueleconomy.gov/ws/rest/vehicle/49670
+mini-countryman,MINI,Countryman SE ALL4 (18 inch Wheels),2026,AWD,Small Sport Utility Vehicle 4WD,212,96,34.99,8.0,800,50222,https://www.fueleconomy.gov/ws/rest/vehicle/50222
+maserati-grancabrio,Maserati,Grancabrio Folgore,2026,AWD,Subcompact Cars,231,83,40.72,9.0,900,50454,https://www.fueleconomy.gov/ws/rest/vehicle/50454
+maserati-granturismo,Maserati,Granturismo Folgore,2026,AWD,Subcompact Cars,235,84,40.12,9.0,900,51100,https://www.fueleconomy.gov/ws/rest/vehicle/51100
+maserati-grecale,Maserati,Grecale Folgore (19 inch wheels),2026,AWD,Small Sport Utility Vehicle 4WD,268,81,41.72,11.0,950,50292,https://www.fueleconomy.gov/ws/rest/vehicle/50292
+mercedes-benz-cla-class,Mercedes-Benz,CLA250 Plus with EQ Tech (R22),2026,RWD,Compact Cars,374,126,27.0,8.75,600,50031,https://www.fueleconomy.gov/ws/rest/vehicle/50031
+mercedes-benz-g-class,Mercedes-Benz,G 580 with EQ Technology,2026,4WD,Standard Sport Utility Vehicle 4WD,239,62,54.0,14.0,1200,49687,https://www.fueleconomy.gov/ws/rest/vehicle/49687
+polestar-4,Polestar,4 Long Range Single Motor,2026,RWD,Standard Sport Utility Vehicle 2WD,310,95,35.0,11.0,800,50033,https://www.fueleconomy.gov/ws/rest/vehicle/50033
+porsche-cayenne,Porsche,Cayenne Coupe Electric Range Setup,2026,AWD,Standard Sport Utility Vehicle 4WD,339,96,34.97,13.0,800,51102,https://www.fueleconomy.gov/ws/rest/vehicle/51102
+porsche-macan,Porsche,Macan Electric 20in Wheels,2026,RWD,Small Sport Utility Vehicle 2WD,332,105,32.1,11.5,700,50458,https://www.fueleconomy.gov/ws/rest/vehicle/50458
+porsche-taycan,Porsche,Taycan 4S Perf Battery Plus 19in All-Season (M+S),2026,AWD,Compact Cars,315,93,36.24,13.0,800,50238,https://www.fueleconomy.gov/ws/rest/vehicle/50238
+rolls-royce-spectre,Rolls-Royce,Spectre (22 inch Wheels),2026,AWD,Compact Cars,277,77,43.65,10.0,1000,49979,https://www.fueleconomy.gov/ws/rest/vehicle/49979
+subaru-trailseeker,Subaru,Trailseeker AWD,2026,AWD,Small Sport Utility Vehicle 4WD,281,117,29.0,8.0,650,50300,https://www.fueleconomy.gov/ws/rest/vehicle/50300
+subaru-uncharted,Subaru,Uncharted,2026,FWD,Small Sport Utility Vehicle 2WD,308,129,25.66,8.0,600,50301,https://www.fueleconomy.gov/ws/rest/vehicle/50301
+toyota-c-hr,Toyota,C-HR AWD 18inch,2026,AWD,Small Sport Utility Vehicle 4WD,287,117,29.0,8.0,650,50307,https://www.fueleconomy.gov/ws/rest/vehicle/50307
+volvo-ec40,Volvo,EC40,2026,RWD,Small Sport Utility Vehicle 2WD,298,106,31.68,8.0,700,49748,https://www.fueleconomy.gov/ws/rest/vehicle/49748
+volvo-ex40,Volvo,EX40,2026,RWD,Small Sport Utility Vehicle 2WD,296,106,31.7,8.0,700,49747,https://www.fueleconomy.gov/ws/rest/vehicle/49747
+audi-q6-etron,Audi,Q6 e-tron ultra,2025,RWD,Standard Sport Utility Vehicle 2WD,321,104,32.49,14.0,750,48685,https://www.fueleconomy.gov/ws/rest/vehicle/48685
+audi-q8-etron,Audi,Q8 e-tron quattro (20 inch wheels),2025,AWD,Standard Sport Utility Vehicle 4WD,272,78,43.18,16.0,950,48299,https://www.fueleconomy.gov/ws/rest/vehicle/48299
+audi-sq6-etron,Audi,SQ6 Sportback e-tron,2025,AWD,Standard Sport Utility Vehicle 4WD,283,91,36.87,14.0,850,48690,https://www.fueleconomy.gov/ws/rest/vehicle/48690
+audi-sq8-etron,Audi,SQ8 e-tron (20 inch wheels),2025,AWD,Standard Sport Utility Vehicle 4WD,242,70,48.15,16.0,1100,48304,https://www.fueleconomy.gov/ws/rest/vehicle/48304
+ford-f-150-lightning,Ford,F-150 Lightning 4WD ER1,2025,AWD,Standard Pickup Trucks 4WD,320,70,47.91,14.6,1100,48705,https://www.fueleconomy.gov/ws/rest/vehicle/48705
+gmc-hummer-ev,GMC,Hummer EV Pickup 2X,2025,AWD,Standard Pickup Trucks 4WD,318,53,63.9,11.2,1450,48343,https://www.fueleconomy.gov/ws/rest/vehicle/48343
+hyundai-ioniq-6,Hyundai,Ioniq 6 RWD (18 inch Wheels),2025,RWD,Midsize Cars,342,132,26.0,7.5,600,48362,https://www.fueleconomy.gov/ws/rest/vehicle/48362
+hyundai-kona,Hyundai,Kona Electric (17 inch Wheels),2025,FWD,Small Sport Utility Vehicle 2WD,261,116,29.08,6.7,650,48357,https://www.fueleconomy.gov/ws/rest/vehicle/48357
+mercedes-benz-eqb,Mercedes-Benz,EQB 250 Plus,2025,FWD,Small Sport Utility Vehicle 2WD,251,107,31.47,8.25,700,49116,https://www.fueleconomy.gov/ws/rest/vehicle/49116
+polestar-2,Polestar,2 Single Motor (19 Inch Wheels),2025,RWD,Midsize Cars,314,114,29.64,8.0,650,48405,https://www.fueleconomy.gov/ws/rest/vehicle/48405
+vinfast-vf-6,Vinfast,VF 6 Plus,2025,FWD,Special Purpose Vehicle 2WD,176,85,39.58,7.24,900,49084,https://www.fueleconomy.gov/ws/rest/vehicle/49084
+vinfast-vf-7,Vinfast,VF 7 Plus,2025,AWD,Special Purpose Vehicle 4WD,209,76,44.37,12.0,1000,49085,https://www.fueleconomy.gov/ws/rest/vehicle/49085
+vinfast-vf-8,Vinfast,VF 8 Eco,2025,AWD,Special Purpose Vehicle 4WD,256,73,46.25,12.0,1050,49086,https://www.fueleconomy.gov/ws/rest/vehicle/49086
+vinfast-vf-9,Vinfast,VF 9 Plus,2025,AWD,Special Purpose Vehicle 4WD,287,68,49.78,15.0,1100,49088,https://www.fueleconomy.gov/ws/rest/vehicle/49088
+volkswagen-id-buzz,Volkswagen,ID. Buzz,2025,RWD,Minivan - 2WD,234,83,40.77,9.0,900,48444,https://www.fueleconomy.gov/ws/rest/vehicle/48444

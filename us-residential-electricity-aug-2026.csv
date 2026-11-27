@@ -1,0 +1,52 @@
+state_slug,state_code,state_name,residential_cents_per_kwh,public_charging_stations,public_ports,dcfc_ports
+connecticut,CT,Connecticut,24.51,1667,4981,761
+maine,ME,Maine,32.11,655,1630,435
+massachusetts,MA,Massachusetts,30.48,4621,11848,1987
+new-hampshire,NH,New Hampshire,27.64,303,824,349
+rhode-island,RI,Rhode Island,28.18,361,890,154
+vermont,VT,Vermont,23.84,548,1358,337
+new-jersey,NJ,New Jersey,24.61,2138,7101,2179
+new-york,NY,New York,28.65,5524,20431,3315
+pennsylvania,PA,Pennsylvania,21.77,2090,5936,2075
+illinois,IL,Illinois,19.32,1933,6388,3055
+indiana,IN,Indiana,17.02,730,2240,1056
+michigan,MI,Michigan,22.99,2073,5727,1787
+ohio,OH,Ohio,19.38,1936,5411,1560
+wisconsin,WI,Wisconsin,19.41,909,2450,969
+iowa,IA,Iowa,17.06,487,1306,586
+kansas,KS,Kansas,15.47,589,1445,392
+minnesota,MN,Minnesota,17.2,1165,3323,1072
+missouri,MO,Missouri,16.02,1345,3345,897
+nebraska,NE,Nebraska,13.54,338,799,305
+north-dakota,ND,North Dakota,13.31,108,283,145
+south-dakota,SD,South Dakota,15.15,114,330,157
+delaware,DE,Delaware,18.7,228,725,309
+district-of-columbia,DC,District of Columbia,25.98,311,1084,61
+florida,FL,Florida,14.99,4455,15441,5464
+georgia,GA,Georgia,15.9,2403,7695,2368
+maryland,MD,Maryland,21.4,1694,5651,1601
+north-carolina,NC,North Carolina,14.95,1931,5946,1925
+south-carolina,SC,South Carolina,15.76,714,2258,968
+virginia,VA,Virginia,17.64,1850,5535,1841
+west-virginia,WV,West Virginia,16.31,181,545,219
+alabama,AL,Alabama,16.33,572,1763,918
+kentucky,KY,Kentucky,13.8,414,1209,473
+mississippi,MS,Mississippi,14.43,225,708,350
+tennessee,TN,Tennessee,13.42,1134,3145,1075
+arkansas,AR,Arkansas,14.37,384,1110,297
+louisiana,LA,Louisiana,12.87,258,848,421
+oklahoma,OK,Oklahoma,14.82,396,1666,1021
+texas,TX,Texas,15.91,3863,13133,5679
+arizona,AZ,Arizona,15.05,1570,4824,1563
+colorado,CO,Colorado,17.17,2927,7946,1707
+idaho,ID,Idaho,13.37,258,744,317
+montana,MT,Montana,15.57,158,481,262
+nevada,NV,Nevada,12.72,645,2867,1282
+new-mexico,NM,New Mexico,16.51,495,1278,623
+utah,UT,Utah,13.31,1030,3238,1041
+wyoming,WY,Wyoming,14.43,126,365,201
+california,CA,California,29.75,20375,69622,19649
+oregon,OR,Oregon,15.92,1659,4326,1344
+washington,WA,Washington,14.63,3227,9186,2429
+alaska,AK,Alaska,29.41,70,194,88
+hawaii,HI,Hawaii,47.18,402,1050,185
