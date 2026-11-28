@@ -3,9 +3,10 @@
 Five tables behind three reference sites, published so every number those sites print can be
 re-checked without scraping a page. Nothing is recalculated on export: the CSVs are written
 straight from the same source files that build the pages, so a mismatch between CSV and page is
-a bug in one of them. The exporters live in `ops/dist/`: `export_csv.py` builds the EV tables,
+a bug in one of them. The exporters live in `scripts/`: `export_csv.py` builds the EV tables,
 `export_legal_csv.py` the state vehicle rules, and `export_obd_csv.py` the OBD code and symptom
-tables.
+tables. `publish_data_repo.py` assembles this repository's published files, and
+`verify_public_repo.py` re-checks the published files against it.
 
 The sites these tables support:
 
@@ -15,6 +16,16 @@ The sites these tables support:
   https://ev.askmycar.com/
 - **streetlegal.askmycar.com** — tint limits, inspections, EV fees, child seats and helmets,
   with the statute behind each: https://streetlegal.askmycar.com/
+
+## Cite this
+
+Links below are pinned to fixed refs, not `main`, so a citation does not drift as files are added.
+The two OBD tables are pinned to commit `c36e5787a7c437c3794e715a63ee2101a5e82c7a` (the commit carrying the final CSV snapshots); this
+README is pinned to the `v1.0` release tag.
+
+- This README — https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/README.md
+- `us-obd-codes-2026-11.csv` — https://raw.githubusercontent.com/ThisBug/askmycar-data/c36e5787a7c437c3794e715a63ee2101a5e82c7a/us-obd-codes-2026-11.csv
+- `us-obd-symptoms-2026-11.csv` — https://raw.githubusercontent.com/ThisBug/askmycar-data/c36e5787a7c437c3794e715a63ee2101a5e82c7a/us-obd-symptoms-2026-11.csv
 
 ## us-residential-electricity-aug-2026.csv
 
@@ -120,6 +131,11 @@ source had no item, not a missing export. Every row's `source_url` points to its
 `https://askmycar.com/obd/{page_slug}/`. The CSV and the page come from the same source
 file, so a mismatch between them is a bug in one of them.
 
+Known limitation: `source_url` is not a field stored in the code JSON — it is assembled
+from `page_slug` at export time. If a page's slug is renamed later, the links already
+written into an older CSV will break; the row itself is still valid, only the URL needs to
+be rebuilt from the current slug.
+
 ## us-obd-symptoms-2026-11.csv
 
 One row per symptom page, 36 rows, behind https://askmycar.com/symptoms/ . All 36 symptom
@@ -131,6 +147,7 @@ JSONs have a built page, so every source row is exported.
 | `title` | — | Symptom title as the page prints it |
 | `one_liner` | — | One-line summary shown under the title |
 | `can_drive_verdict` | — | Drive verdict: `safe` / `caution` / `stop` |
+| `can_drive_text` | — | Full drivability note from the symptom JSON, copied verbatim; not truncated or rewritten |
 | `likely_codes` | list | Codes the symptom commonly sets; several joined by ` \| `; empty means no code is recorded for it |
 | `stop_if` | list | Stop-and-get-it-looked-at conditions; several joined by ` \| ` |
 | `source_url` | URL | Full absolute URL of the symptom page, no `.html`, no `www` |
@@ -140,3 +157,8 @@ but prints no standalone count, so none is exported rather than derived. Multi-v
 use ` | ` (space, pipe, space). Every row's `source_url` points to its own page:
 `https://askmycar.com/symptoms/{slug}/`. The CSV and the page come from the same source
 file, so a mismatch between them is a bug in one of them.
+
+Known limitation: `source_url` is not a field stored in the symptom JSON — it is assembled
+from `slug` at export time. If a symptom page's slug is renamed later, the links already
+written into an older CSV will break; the row itself is still valid, only the URL needs to
+be rebuilt from the current slug.
