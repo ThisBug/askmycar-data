@@ -1,0 +1,491 @@
+{
+  "dataset": "us-residential-electricity",
+  "title": "Residential electricity by state",
+  "description": "One row per state: residential cents/kWh, public stations, ports and DCFC ports.",
+  "license": "CC0-1.0",
+  "source_url": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-residential-electricity-aug-2026.csv",
+  "generated_at": "2026-11-28T12:21:18+00:00",
+  "count": 51,
+  "columns": [
+    "state_slug",
+    "state_code",
+    "state_name",
+    "residential_cents_per_kwh",
+    "public_charging_stations",
+    "public_ports",
+    "dcfc_ports"
+  ],
+  "search_columns": [
+    "state_name",
+    "state_code"
+  ],
+  "table_columns": [
+    "state_name",
+    "residential_cents_per_kwh",
+    "public_charging_stations",
+    "public_ports",
+    "dcfc_ports"
+  ],
+  "rows": [
+    {
+      "state_slug": "connecticut",
+      "state_code": "CT",
+      "state_name": "Connecticut",
+      "residential_cents_per_kwh": "24.51",
+      "public_charging_stations": "1667",
+      "public_ports": "4981",
+      "dcfc_ports": "761"
+    },
+    {
+      "state_slug": "maine",
+      "state_code": "ME",
+      "state_name": "Maine",
+      "residential_cents_per_kwh": "32.11",
+      "public_charging_stations": "655",
+      "public_ports": "1630",
+      "dcfc_ports": "435"
+    },
+    {
+      "state_slug": "massachusetts",
+      "state_code": "MA",
+      "state_name": "Massachusetts",
+      "residential_cents_per_kwh": "30.48",
+      "public_charging_stations": "4621",
+      "public_ports": "11848",
+      "dcfc_ports": "1987"
+    },
+    {
+      "state_slug": "new-hampshire",
+      "state_code": "NH",
+      "state_name": "New Hampshire",
+      "residential_cents_per_kwh": "27.64",
+      "public_charging_stations": "303",
+      "public_ports": "824",
+      "dcfc_ports": "349"
+    },
+    {
+      "state_slug": "rhode-island",
+      "state_code": "RI",
+      "state_name": "Rhode Island",
+      "residential_cents_per_kwh": "28.18",
+      "public_charging_stations": "361",
+      "public_ports": "890",
+      "dcfc_ports": "154"
+    },
+    {
+      "state_slug": "vermont",
+      "state_code": "VT",
+      "state_name": "Vermont",
+      "residential_cents_per_kwh": "23.84",
+      "public_charging_stations": "548",
+      "public_ports": "1358",
+      "dcfc_ports": "337"
+    },
+    {
+      "state_slug": "new-jersey",
+      "state_code": "NJ",
+      "state_name": "New Jersey",
+      "residential_cents_per_kwh": "24.61",
+      "public_charging_stations": "2138",
+      "public_ports": "7101",
+      "dcfc_ports": "2179"
+    },
+    {
+      "state_slug": "new-york",
+      "state_code": "NY",
+      "state_name": "New York",
+      "residential_cents_per_kwh": "28.65",
+      "public_charging_stations": "5524",
+      "public_ports": "20431",
+      "dcfc_ports": "3315"
+    },
+    {
+      "state_slug": "pennsylvania",
+      "state_code": "PA",
+      "state_name": "Pennsylvania",
+      "residential_cents_per_kwh": "21.77",
+      "public_charging_stations": "2090",
+      "public_ports": "5936",
+      "dcfc_ports": "2075"
+    },
+    {
+      "state_slug": "illinois",
+      "state_code": "IL",
+      "state_name": "Illinois",
+      "residential_cents_per_kwh": "19.32",
+      "public_charging_stations": "1933",
+      "public_ports": "6388",
+      "dcfc_ports": "3055"
+    },
+    {
+      "state_slug": "indiana",
+      "state_code": "IN",
+      "state_name": "Indiana",
+      "residential_cents_per_kwh": "17.02",
+      "public_charging_stations": "730",
+      "public_ports": "2240",
+      "dcfc_ports": "1056"
+    },
+    {
+      "state_slug": "michigan",
+      "state_code": "MI",
+      "state_name": "Michigan",
+      "residential_cents_per_kwh": "22.99",
+      "public_charging_stations": "2073",
+      "public_ports": "5727",
+      "dcfc_ports": "1787"
+    },
+    {
+      "state_slug": "ohio",
+      "state_code": "OH",
+      "state_name": "Ohio",
+      "residential_cents_per_kwh": "19.38",
+      "public_charging_stations": "1936",
+      "public_ports": "5411",
+      "dcfc_ports": "1560"
+    },
+    {
+      "state_slug": "wisconsin",
+      "state_code": "WI",
+      "state_name": "Wisconsin",
+      "residential_cents_per_kwh": "19.41",
+      "public_charging_stations": "909",
+      "public_ports": "2450",
+      "dcfc_ports": "969"
+    },
+    {
+      "state_slug": "iowa",
+      "state_code": "IA",
+      "state_name": "Iowa",
+      "residential_cents_per_kwh": "17.06",
+      "public_charging_stations": "487",
+      "public_ports": "1306",
+      "dcfc_ports": "586"
+    },
+    {
+      "state_slug": "kansas",
+      "state_code": "KS",
+      "state_name": "Kansas",
+      "residential_cents_per_kwh": "15.47",
+      "public_charging_stations": "589",
+      "public_ports": "1445",
+      "dcfc_ports": "392"
+    },
+    {
+      "state_slug": "minnesota",
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "residential_cents_per_kwh": "17.2",
+      "public_charging_stations": "1165",
+      "public_ports": "3323",
+      "dcfc_ports": "1072"
+    },
+    {
+      "state_slug": "missouri",
+      "state_code": "MO",
+      "state_name": "Missouri",
+      "residential_cents_per_kwh": "16.02",
+      "public_charging_stations": "1345",
+      "public_ports": "3345",
+      "dcfc_ports": "897"
+    },
+    {
+      "state_slug": "nebraska",
+      "state_code": "NE",
+      "state_name": "Nebraska",
+      "residential_cents_per_kwh": "13.54",
+      "public_charging_stations": "338",
+      "public_ports": "799",
+      "dcfc_ports": "305"
+    },
+    {
+      "state_slug": "north-dakota",
+      "state_code": "ND",
+      "state_name": "North Dakota",
+      "residential_cents_per_kwh": "13.31",
+      "public_charging_stations": "108",
+      "public_ports": "283",
+      "dcfc_ports": "145"
+    },
+    {
+      "state_slug": "south-dakota",
+      "state_code": "SD",
+      "state_name": "South Dakota",
+      "residential_cents_per_kwh": "15.15",
+      "public_charging_stations": "114",
+      "public_ports": "330",
+      "dcfc_ports": "157"
+    },
+    {
+      "state_slug": "delaware",
+      "state_code": "DE",
+      "state_name": "Delaware",
+      "residential_cents_per_kwh": "18.7",
+      "public_charging_stations": "228",
+      "public_ports": "725",
+      "dcfc_ports": "309"
+    },
+    {
+      "state_slug": "district-of-columbia",
+      "state_code": "DC",
+      "state_name": "District of Columbia",
+      "residential_cents_per_kwh": "25.98",
+      "public_charging_stations": "311",
+      "public_ports": "1084",
+      "dcfc_ports": "61"
+    },
+    {
+      "state_slug": "florida",
+      "state_code": "FL",
+      "state_name": "Florida",
+      "residential_cents_per_kwh": "14.99",
+      "public_charging_stations": "4455",
+      "public_ports": "15441",
+      "dcfc_ports": "5464"
+    },
+    {
+      "state_slug": "georgia",
+      "state_code": "GA",
+      "state_name": "Georgia",
+      "residential_cents_per_kwh": "15.9",
+      "public_charging_stations": "2403",
+      "public_ports": "7695",
+      "dcfc_ports": "2368"
+    },
+    {
+      "state_slug": "maryland",
+      "state_code": "MD",
+      "state_name": "Maryland",
+      "residential_cents_per_kwh": "21.4",
+      "public_charging_stations": "1694",
+      "public_ports": "5651",
+      "dcfc_ports": "1601"
+    },
+    {
+      "state_slug": "north-carolina",
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "residential_cents_per_kwh": "14.95",
+      "public_charging_stations": "1931",
+      "public_ports": "5946",
+      "dcfc_ports": "1925"
+    },
+    {
+      "state_slug": "south-carolina",
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "residential_cents_per_kwh": "15.76",
+      "public_charging_stations": "714",
+      "public_ports": "2258",
+      "dcfc_ports": "968"
+    },
+    {
+      "state_slug": "virginia",
+      "state_code": "VA",
+      "state_name": "Virginia",
+      "residential_cents_per_kwh": "17.64",
+      "public_charging_stations": "1850",
+      "public_ports": "5535",
+      "dcfc_ports": "1841"
+    },
+    {
+      "state_slug": "west-virginia",
+      "state_code": "WV",
+      "state_name": "West Virginia",
+      "residential_cents_per_kwh": "16.31",
+      "public_charging_stations": "181",
+      "public_ports": "545",
+      "dcfc_ports": "219"
+    },
+    {
+      "state_slug": "alabama",
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "residential_cents_per_kwh": "16.33",
+      "public_charging_stations": "572",
+      "public_ports": "1763",
+      "dcfc_ports": "918"
+    },
+    {
+      "state_slug": "kentucky",
+      "state_code": "KY",
+      "state_name": "Kentucky",
+      "residential_cents_per_kwh": "13.8",
+      "public_charging_stations": "414",
+      "public_ports": "1209",
+      "dcfc_ports": "473"
+    },
+    {
+      "state_slug": "mississippi",
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "residential_cents_per_kwh": "14.43",
+      "public_charging_stations": "225",
+      "public_ports": "708",
+      "dcfc_ports": "350"
+    },
+    {
+      "state_slug": "tennessee",
+      "state_code": "TN",
+      "state_name": "Tennessee",
+      "residential_cents_per_kwh": "13.42",
+      "public_charging_stations": "1134",
+      "public_ports": "3145",
+      "dcfc_ports": "1075"
+    },
+    {
+      "state_slug": "arkansas",
+      "state_code": "AR",
+      "state_name": "Arkansas",
+      "residential_cents_per_kwh": "14.37",
+      "public_charging_stations": "384",
+      "public_ports": "1110",
+      "dcfc_ports": "297"
+    },
+    {
+      "state_slug": "louisiana",
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "residential_cents_per_kwh": "12.87",
+      "public_charging_stations": "258",
+      "public_ports": "848",
+      "dcfc_ports": "421"
+    },
+    {
+      "state_slug": "oklahoma",
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "residential_cents_per_kwh": "14.82",
+      "public_charging_stations": "396",
+      "public_ports": "1666",
+      "dcfc_ports": "1021"
+    },
+    {
+      "state_slug": "texas",
+      "state_code": "TX",
+      "state_name": "Texas",
+      "residential_cents_per_kwh": "15.91",
+      "public_charging_stations": "3863",
+      "public_ports": "13133",
+      "dcfc_ports": "5679"
+    },
+    {
+      "state_slug": "arizona",
+      "state_code": "AZ",
+      "state_name": "Arizona",
+      "residential_cents_per_kwh": "15.05",
+      "public_charging_stations": "1570",
+      "public_ports": "4824",
+      "dcfc_ports": "1563"
+    },
+    {
+      "state_slug": "colorado",
+      "state_code": "CO",
+      "state_name": "Colorado",
+      "residential_cents_per_kwh": "17.17",
+      "public_charging_stations": "2927",
+      "public_ports": "7946",
+      "dcfc_ports": "1707"
+    },
+    {
+      "state_slug": "idaho",
+      "state_code": "ID",
+      "state_name": "Idaho",
+      "residential_cents_per_kwh": "13.37",
+      "public_charging_stations": "258",
+      "public_ports": "744",
+      "dcfc_ports": "317"
+    },
+    {
+      "state_slug": "montana",
+      "state_code": "MT",
+      "state_name": "Montana",
+      "residential_cents_per_kwh": "15.57",
+      "public_charging_stations": "158",
+      "public_ports": "481",
+      "dcfc_ports": "262"
+    },
+    {
+      "state_slug": "nevada",
+      "state_code": "NV",
+      "state_name": "Nevada",
+      "residential_cents_per_kwh": "12.72",
+      "public_charging_stations": "645",
+      "public_ports": "2867",
+      "dcfc_ports": "1282"
+    },
+    {
+      "state_slug": "new-mexico",
+      "state_code": "NM",
+      "state_name": "New Mexico",
+      "residential_cents_per_kwh": "16.51",
+      "public_charging_stations": "495",
+      "public_ports": "1278",
+      "dcfc_ports": "623"
+    },
+    {
+      "state_slug": "utah",
+      "state_code": "UT",
+      "state_name": "Utah",
+      "residential_cents_per_kwh": "13.31",
+      "public_charging_stations": "1030",
+      "public_ports": "3238",
+      "dcfc_ports": "1041"
+    },
+    {
+      "state_slug": "wyoming",
+      "state_code": "WY",
+      "state_name": "Wyoming",
+      "residential_cents_per_kwh": "14.43",
+      "public_charging_stations": "126",
+      "public_ports": "365",
+      "dcfc_ports": "201"
+    },
+    {
+      "state_slug": "california",
+      "state_code": "CA",
+      "state_name": "California",
+      "residential_cents_per_kwh": "29.75",
+      "public_charging_stations": "20375",
+      "public_ports": "69622",
+      "dcfc_ports": "19649"
+    },
+    {
+      "state_slug": "oregon",
+      "state_code": "OR",
+      "state_name": "Oregon",
+      "residential_cents_per_kwh": "15.92",
+      "public_charging_stations": "1659",
+      "public_ports": "4326",
+      "dcfc_ports": "1344"
+    },
+    {
+      "state_slug": "washington",
+      "state_code": "WA",
+      "state_name": "Washington",
+      "residential_cents_per_kwh": "14.63",
+      "public_charging_stations": "3227",
+      "public_ports": "9186",
+      "dcfc_ports": "2429"
+    },
+    {
+      "state_slug": "alaska",
+      "state_code": "AK",
+      "state_name": "Alaska",
+      "residential_cents_per_kwh": "29.41",
+      "public_charging_stations": "70",
+      "public_ports": "194",
+      "dcfc_ports": "88"
+    },
+    {
+      "state_slug": "hawaii",
+      "state_code": "HI",
+      "state_name": "Hawaii",
+      "residential_cents_per_kwh": "47.18",
+      "public_charging_stations": "402",
+      "public_ports": "1050",
+      "dcfc_ports": "185"
+    }
+  ],
+  "source_sha256": "0861d51e7d79de82f9d4934c40425b16a94bcad19e9aa256571f53cfbd3ef944"
+}

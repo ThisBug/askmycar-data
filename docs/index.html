@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>askmycar open data — dataset browser</title>
+  <meta name="description" content="Search the five CC0-1.0 tables behind askmycar.com, ev.askmycar.com and streetlegal.askmycar.com: OBD codes, symptoms, state electricity rates, EPA EV efficiency and state vehicle rules.">
+  <link rel="canonical" href="https://thisbug.github.io/askmycar-data/">
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --accent: #0f172a;
+      --badge: #eef2f7;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+    h1 { font-size: 1.5rem; margin: 0 0 6px; }
+    .blurb { color: var(--muted); max-width: 64ch; margin: 0 0 18px; }
+    .meta { font-size: 0.85rem; color: var(--muted); margin-bottom: 20px; }
+    .meta a { color: var(--ink); }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 16px; }
+    input[type="search"] {
+      flex: 1 1 260px; padding: 10px 12px; font-size: 1rem;
+      border: 1px solid var(--line); border-radius: 10px; background: var(--card);
+    }
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    button.chip {
+      border: 1px solid var(--line); background: var(--card); color: var(--ink);
+      border-radius: 999px; padding: 6px 12px; font-size: 0.85rem; cursor: pointer;
+    }
+    button.chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .stats { font-size: 0.85rem; color: var(--muted); margin: 4px 0 18px; }
+    .group { margin-bottom: 28px; }
+    .group h2 { font-size: 1.05rem; margin: 0 0 8px; }
+    .group .count { color: var(--muted); font-weight: normal; }
+    .table-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: auto; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.875rem; }
+    th, td { text-align: left; padding: 9px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+    th { color: var(--muted); font-weight: 600; white-space: nowrap; }
+    td { word-break: break-word; }
+    td a { color: var(--ink); }
+    .empty { color: var(--muted); padding: 24px 0; }
+    .badge { display: inline-block; background: var(--badge); border-radius: 6px; padding: 1px 7px; font-size: 0.75rem; }
+    footer { margin-top: 40px; font-size: 0.8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>askmycar open data</h1>
+    <p class="blurb">
+      The five tables behind the three reference sites, published under CC0-1.0.
+      Every number traces to the CSV linked in each dataset; rows are copied
+      verbatim from the source files, not recalculated here.
+    </p>
+    <p class="meta">
+      Sites:
+      <a href="https://askmycar.com/">askmycar.com</a> ·
+      <a href="https://ev.askmycar.com/">ev.askmycar.com</a> ·
+      <a href="https://streetlegal.askmycar.com/">streetlegal.askmycar.com</a>
+    </p>
+
+    <div class="toolbar">
+      <input type="search" id="q" placeholder="Search codes, symptoms, states, models…" aria-label="Search datasets">
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div id="results"></div>
+
+    <footer>
+      Generated static page, no third-party scripts. Dataset JSON lives in
+      <code>docs/data/</code>; the generator is
+      <code>scripts/build_docs_data.py</code>. Licence: CC0-1.0.
+    </footer>
+  </div>
+
+  <script>
+    "use strict";
+
+    var datasets = [];
+    var active = "all";
+    var query = "";
+
+    function escapeHtml(value) {
+      return String(value == null ? "" : value)
+        .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+
+    function matches(row, ds, q) {
+      if (!q) return true;
+      var hay = ds.search_columns.map(function (c) { return row[c] || ""; }).join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    }
+
+    function cellHtml(row, col) {
+      var v = row[col] || "";
+      if (/^https?:\/\//.test(v)) {
+        return '<a href="' + escapeHtml(v) + '" rel="noopener nofollow">' + escapeHtml(v) + "</a>";
+      }
+      return escapeHtml(v);
+    }
+
+    function renderGroup(ds, rows) {
+      if (!rows.length) return "";
+      var cols = ds.table_columns;
+      var head = cols.map(function (c) { return "<th>" + escapeHtml(c) + "</th>"; }).join("");
+      var body = rows.map(function (row) {
+        var tds = cols.map(function (c) { return "<td>" + cellHtml(row, c) + "</td>"; }).join("");
+        return "<tr>" + tds + "</tr>";
+      }).join("");
+      return '<section class="group">' +
+        "<h2>" + escapeHtml(ds.title) + ' <span class="count">(' + rows.length + ")</span></h2>" +
+        '<div class="table-card"><table><thead><tr>' + head + "</tr></thead><tbody>" + body + "</tbody></table></div>" +
+        "</section>";
+    }
+
+    function render() {
+      var q = query.trim().toLowerCase();
+      var host = document.getElementById("results");
+      var chips = document.getElementById("chips");
+      var totalShown = 0;
+      var html = "";
+
+      datasets.forEach(function (ds) {
+        var rows = ds.rows.filter(function (row) { return matches(row, ds, q); });
+        totalShown += rows.length;
+        if (active !== "all" && ds.id !== active) return;
+        html += renderGroup(ds, rows);
+      });
+
+      // Recompute visible count only for the active filter.
+      var visible = 0;
+      datasets.forEach(function (ds) {
+        if (active !== "all" && ds.id !== active) return;
+        visible += ds.rows.filter(function (row) { return matches(row, ds, q); }).length;
+      });
+
+      if (!html) {
+        html = '<p class="empty">No matching rows' + (q ? ' for “' + escapeHtml(query.trim()) + '”' : "") + ".</p>";
+      }
+      host.innerHTML = html;
+      document.getElementById("stats").textContent =
+        "Showing " + visible + " of " + datasets.reduce(function (s, d) { return s + d.rows.length; }, 0) + " rows";
+    }
+
+    function buildChips() {
+      var chips = document.getElementById("chips");
+      var all = [{ id: "all", title: "All" }].concat(datasets.map(function (d) { return { id: d.id, title: d.title }; }));
+      chips.innerHTML = all.map(function (d) {
+        return '<button class="chip' + (d.id === active ? " active" : "") + '" data-id="' + escapeHtml(d.id) + '">' +
+          escapeHtml(d.title) + "</button>";
+      }).join("");
+      chips.querySelectorAll("button.chip").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          active = btn.getAttribute("data-id");
+          buildChips();
+          render();
+        });
+      });
+    }
+
+    function load() {
+      fetch("data/manifest.json")
+        .then(function (r) { return r.json(); })
+        .then(function (manifest) {
+          return Promise.all(manifest.datasets.map(function (entry) {
+            return fetch(entry.file).then(function (r) { return r.json(); });
+          }));
+        })
+        .then(function (loaded) {
+          datasets = loaded;
+          buildChips();
+          render();
+        })
+        .catch(function (err) {
+          document.getElementById("results").innerHTML =
+            '<p class="empty">Failed to load dataset JSON: ' + escapeHtml(err) + "</p>";
+        });
+    }
+
+    document.getElementById("q").addEventListener("input", function (e) {
+      query = e.target.value;
+      render();
+    });
+
+    load();
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-11-28T12:21:18+00:00",
+  "license": "CC0-1.0",
+  "datasets": [
+    {
+      "id": "obd-codes",
+      "title": "OBD-II trouble codes",
+      "file": "data/obd-codes.json",
+      "csv": "us-obd-codes-2026-11.csv",
+      "count": 52,
+      "source_sha256": "f4e6be10b181b5d284e3d10c467e63bffa60c0eaaa6ebae07d1f179ce9762408",
+      "source_url": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-obd-codes-2026-11.csv"
+    },
+    {
+      "id": "obd-symptoms",
+      "title": "Symptoms",
+      "file": "data/obd-symptoms.json",
+      "csv": "us-obd-symptoms-2026-11.csv",
+      "count": 36,
+      "source_sha256": "1c77cbff7310e59d087a3ce4260fa56937b2b0176cbb102860ae7ad6afecc4c0",
+      "source_url": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-obd-symptoms-2026-11.csv"
+    },
+    {
+      "id": "us-residential-electricity",
+      "title": "Residential electricity by state",
+      "file": "data/us-residential-electricity.json",
+      "csv": "us-residential-electricity-aug-2026.csv",
+      "count": 51,
+      "source_sha256": "0861d51e7d79de82f9d4934c40425b16a94bcad19e9aa256571f53cfbd3ef944",
+      "source_url": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-residential-electricity-aug-2026.csv"
+    },
+    {
+      "id": "epa-ev-efficiency",
+      "title": "EPA EV efficiency",
+      "file": "data/epa-ev-efficiency.json",
+      "csv": "epa-ev-efficiency-2026.csv",
+      "count": 83,
+      "source_sha256": "289cc73ac573e662cf5f5f576fe11d8fec8949d0650c20ce811e02dd937ae2a7",
+      "source_url": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/epa-ev-efficiency-2026.csv"
+    },
+    {
+      "id": "us-vehicle-rules",
+      "title": "State vehicle rules",
+      "file": "data/us-vehicle-rules.json",
+      "csv": "us-vehicle-rules-2026-11.csv",
+      "count": 11,
+      "source_sha256": "dd1c3dac3020ee9bca1d800acee360136cbcac29eee3f87cb31012ab8118a695",
+      "source_url": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-vehicle-rules-2026-11.csv"
+    }
+  ]
+}

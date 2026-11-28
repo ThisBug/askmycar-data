@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thisbug.github.io/askmycar-data/sitemap.xml
