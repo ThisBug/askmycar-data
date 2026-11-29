@@ -6,6 +6,64 @@
   <title>askmycar open data — dataset browser</title>
   <meta name="description" content="Search the five CC0-1.0 tables behind askmycar.com, ev.askmycar.com and streetlegal.askmycar.com: OBD codes, symptoms, state electricity rates, EPA EV efficiency and state vehicle rules.">
   <link rel="canonical" href="https://thisbug.github.io/askmycar-data/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Dataset",
+    "name": "askmycar US automotive reference data (2026-11)",
+    "description": "Five CC0-1.0 tables for the United States: OBD-II trouble codes (52 rows), OBD symptoms (36), residential electricity prices by state (51), EPA EV efficiency (83 models) and state vehicle rules (11 states). Searchable in the browser below and downloadable as CSV.",
+    "url": "https://thisbug.github.io/askmycar-data/",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "isAccessibleForFree": true,
+    "version": "1.0",
+    "datePublished": "2026-11-28",
+    "creator": {
+      "@type": "Organization",
+      "name": "ThisBug",
+      "url": "https://askmycar.com/"
+    },
+    "keywords": ["OBD", "automotive diagnostics", "electric vehicles", "electricity prices", "vehicle regulations", "open data"],
+    "citation": "https://github.com/ThisBug/askmycar-data/blob/main/CITATION.cff",
+    "distribution": [
+      {
+        "@type": "DataDownload",
+        "name": "OBD trouble codes (52 rows, CSV)",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-obd-codes-2026-11.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "OBD symptoms (36 rows, CSV)",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-obd-symptoms-2026-11.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Residential electricity by state (51 rows, CSV)",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-residential-electricity-aug-2026.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "EPA EV efficiency (83 models, CSV)",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/epa-ev-efficiency-2026.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "State vehicle rules (11 states, CSV)",
+        "encodingFormat": "text/csv",
+        "contentUrl": "https://raw.githubusercontent.com/ThisBug/askmycar-data/v1.0/us-vehicle-rules-2026-11.csv"
+      },
+      {
+        "@type": "DataDownload",
+        "name": "Bundle: five tables plus schema, field dictionary, changelog and citation",
+        "encodingFormat": "application/zip",
+        "contentUrl": "https://askmycar.com/downloads/askmycar-data-pack-2026-11.zip"
+      }
+    ]
+  }
+  </script>
   <style>
     :root {
       --bg: #f8fafc;

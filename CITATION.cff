@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these tables, cite them as below. Attribution is not required under CC0-1.0 - the citation is what we ask for, not a licence condition."
+type: dataset
+title: "askmycar US automotive reference data (2026-11)"
+abstract: >-
+  Five machine-readable tables for the United States: OBD-II trouble codes (52 rows), OBD
+  symptoms (36), residential electricity prices by state (51), EPA EV efficiency (83 models),
+  and state vehicle rules covering tint, inspection, EV fees, child seats and helmets (11 states).
+  Field definitions, sources and retrieval months are carried in each row where a verified
+  source exists; blank means no verified source, never an estimate.
+authors:
+  - name: "ThisBug"
+    website: "https://askmycar.com/"
+version: "1.0"
+date-released: "2026-11-28"
+license: CC0-1.0
+repository-code: "https://github.com/ThisBug/askmycar-data"
+url: "https://github.com/ThisBug/askmycar-data"
+keywords:
+  - obd
+  - automotive
+  - diagnostics
+  - electric-vehicles
+  - electricity-prices
+  - vehicle-regulations
+  - open-data
