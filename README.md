@@ -17,6 +17,28 @@ The sites these tables support:
 - **streetlegal.askmycar.com** — tint limits, inspections, EV fees, child seats and helmets,
   with the statute behind each: https://streetlegal.askmycar.com/
 
+Every table is also served as JSON from the sites themselves, with CORS open, for code that
+would rather fetch than download:
+
+- https://askmycar.com/data/obd-codes.json · https://askmycar.com/data/obd-symptoms.json
+- https://ev.askmycar.com/data/us-residential-electricity.json · https://ev.askmycar.com/data/epa-ev-efficiency.json
+- https://streetlegal.askmycar.com/data/us-vehicle-rules.json
+
+Each response carries `dataset`, `description`, `license`, `source_url`, `generated_at`,
+`count`, `columns` and `rows`, with the row values identical to the CSV.
+
+## Packaged copies
+
+The CSVs here are the source of truth and are free. If you would rather not assemble them,
+the same files are also sold pre-packaged, with a schema, a field dictionary, a changelog and
+citation metadata — the archives contain byte-identical CSVs, nothing extra is invented for
+the paid version:
+
+- Full five-table pack, 233 rows — US$19: https://payhip.com/b/W1ybL
+- OBD slice: 52 codes + 36 symptoms — US$12: https://payhip.com/b/lsySw
+- EV slice: 51 states + 83 EPA trims — US$12: https://payhip.com/b/48IcF
+- Free five-row sample, one row from each table — US$0: https://payhip.com/b/FPMvb
+
 ## Cite this
 
 Links below are pinned to fixed refs, not `main`, so a citation does not drift as files are added.
